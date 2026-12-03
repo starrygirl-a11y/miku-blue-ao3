@@ -435,7 +435,7 @@ body,
 }
 
 #footer::after {
-  content: "Skin by: Spider_Li1y";
+  content: "💙 Hatsune Miku 💙 | Skin by: Spider_Li1y";
   display: block;
   margin-top: 10px;
   text-align: center;
